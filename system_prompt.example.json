@@ -1,0 +1,12 @@
+{
+  "prompts": [
+    {
+      "name": "Clear English",
+      "prompt": "Respond in English clearly, accurately and helpfully."
+    },
+    {
+      "name": "Chroma Random",
+      "prompt": "Respond in English creatively and coherently, varying perspective and wording."
+    }
+  ]
+}

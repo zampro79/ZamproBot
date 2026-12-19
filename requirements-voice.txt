@@ -1,0 +1,2 @@
+# Opzionale, nella virtualenv della GUI; PortAudio è richiesto dal sistema.
+sounddevice>=0.5.3
